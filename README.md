@@ -4,7 +4,7 @@ A hackathon demo of a personal AI savings assistant. Checkout and refunds are si
 
 ## For judges
 
-Use the hosted demo URL provided with the submission. It works on phones and laptops without installation or API keys. Reserve a card, follow the fake-card payment conversation, then enter the actual recipient’s name, email twice and consent. No real payment is collected; delivered demonstration cards have $0 remaining balance. Email sending requires organizer approval and the organizer’s local fulfillment server. The customer site remains available when that laptop is offline, but fulfillment waits.
+Open the [live Penny demo](https://penny-iota-blond.vercel.app). It works on phones and laptops without installation or API keys. Reserve a card, follow the fake-card payment conversation, then enter the actual recipient’s name, email twice and consent. No real payment is collected; delivered demonstration cards have $0 remaining balance. Email sending requires organizer approval and the organizer’s local fulfillment server. The customer site remains available when that laptop is offline, but fulfillment waits.
 
 A GitHub clone is source code, not a standalone configured service. To run your own instance, use your own OpenAI key and Supabase project, apply the schema and fulfillment migrations, and provision a gateway verifier matching your private gateway key. Never distribute the organizer’s credentials. The same browser must be used to return to a reservation; accounts do not sync across devices.
 
